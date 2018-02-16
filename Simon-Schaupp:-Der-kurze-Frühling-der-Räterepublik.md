@@ -1,6 +1,6 @@
 Vor hundert Jahren gelang einem behäbigen Völkchen am Rande der Alpen eine der wenigen erfolgreichen Revolutionen Deutschlands. Das Tagebuch der Bayerischen Räterepublik rekonstruiert das Geschehen anhand der Erlebnisse dreier revolutionärer Persönlichkeiten: Dem Anarchisten Erich Mühsam (Revolutionärer Arbeiterrat), der Kommunistin Hilde Kramer (KPD) und dem radikalen Sozialisten Ernst Toller (USPD).
 
-
+![https://www.under-kurze-fruehling-der-raeterepublik](https://www.unrast-verlag.de/vorankuendigungen/der-kurze-fruehling-der-raeterepublik-detail)
 
 Das Buch hebt sich in mehrerlei Hinsicht von der bisher zur Bayerischen Räterepublik erschienenen Literatur ab. Konzipiert als politische Dreierbiographie liefert es einen persönlichen Einblick in die Hoffnungen, Strategien und Fehlschläge der bayerischen Revolution.
 
