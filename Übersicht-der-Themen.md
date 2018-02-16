@@ -3,10 +3,13 @@ oder einfach die Quelle anfügen ...
 
 # Neuerscheinungen
 Günther Gerstenberg
+
 Conny Naumann
+
 Simon Schaupp
 
-folgt
+## folgt## 
 Günter Baumgartner Bayern in reGierungsbezirken
+
 neue Seiten im Aufbau 
 
