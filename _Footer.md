@@ -1,0 +1,1 @@
+Hinweise auch die Webseiten [http://plenum-R.org](http://plenum-R.org) und [http://raete-muenchen.de](http://raete-muenchen.de) und wenn es für alle bedeutend ist, auch über die Mailingliste [<mailto:plenum_r-subscribe@lists.riseup.net>](<mailto:plenum_r-subscribe@lists.riseup.net>)
