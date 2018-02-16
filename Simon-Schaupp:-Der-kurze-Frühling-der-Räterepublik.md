@@ -1,3 +1,4 @@
+# Simon Schaupp: Der kurze Frühling der Räterepublik
 Vor hundert Jahren gelang einem behäbigen Völkchen am Rande der Alpen eine der wenigen erfolgreichen Revolutionen Deutschlands. Das Tagebuch der Bayerischen Räterepublik rekonstruiert das Geschehen anhand der Erlebnisse dreier revolutionärer Persönlichkeiten: Dem Anarchisten Erich Mühsam (Revolutionärer Arbeiterrat), der Kommunistin Hilde Kramer (KPD) und dem radikalen Sozialisten Ernst Toller (USPD).
 
 ![https://www.under-kurze-fruehling-der-raeterepublik](https://www.unrast-verlag.de/images/stories/virtuemart/product/978-3-89771-248-58.jpg)
