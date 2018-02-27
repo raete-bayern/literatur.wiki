@@ -103,3 +103,13 @@ mehr ab 1925 in Münchner Zeitensprünge – Stadtführungen in München [Zeiten
 Münchner Zeitensprünge – Stadtführungen mit Rudolf Hartbrunner
 
 [ohrenzeuge-des-mordes](http://raete-muenchen.de/faulhaber-21-2-ohrenzeuge-des-mordes)
+
+**Stuttgarter Schuldbekenntnis** (auch: Schulderklärung der evangelischen Christenheit Deutsch-
+lands) vom 19 / 10 / 1945, [http://de.wikipedia.org/wiki/Stuttgarter_Schuldbekenntnis](http://de.wikipedia.org/wiki/Stuttgarter_Schuldbekenntnis).
+
+Zum Verhalten der Kirchenleitungen im Nationalsozialismus sei Konrad Adenauer (1876–1967) zitiert: „Ich glaube, daß, wenn die Bischöfe alle miteinander an einem bestimmten Tage öffentlich von den Kanzeln aus dagegen Stellung genommen hätten, sie vieles hätten verhüten können. Das ist nicht geschehen und dafür gibt es keine Entschuldigung. 
+
+Wenn die Bischöfe dadurch ins Gefängnis oder in Konzentrationslager gekommen wären, so wäre das kein Schade, im Gegenteil. Alles das ist nicht geschehen und darum schweigt man am besten.“ (Konrad Adenauer an Pastor Bernhard Cus-
+todis, Bonn, 23 / 02 / 1946, in: ders., Briefe 1945–1947, Berlin, 1983, S. 172 f., zit. n. Dahm, Volker,
+Feiber, Albert A., Mehringer, Hartmut, Möller, Horst (Hg.), Die tödliche Utopie, Bilder, Texte, Doku-
+mente, Daten zum Dritten Reich, München, 2008 5 , S. 515).
